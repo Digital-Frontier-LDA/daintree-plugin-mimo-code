@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_mimo_code",
+  "project_id": "4a3eda50-4ae1-47a6-a2e8-d0689faa569f"
+}
