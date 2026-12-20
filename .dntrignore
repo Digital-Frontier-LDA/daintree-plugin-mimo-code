@@ -1,0 +1,3 @@
+# Exclude non-runtime files from the plugin archive.
+EVIDENCE.md
+fixtures/
