@@ -1,0 +1,6 @@
+{
+  "source": "https://mimo.mi.com/ (Xiaomi MIMO wordmark, inline SVG in the page header)",
+  "transform": "the first letter M of the wordmark, exact vendor outlines joined in one path; the other letters dropped, flat #ff6900, transparent, square viewBox with the mark at 86%",
+  "sha256": "b715561c0e896159be45dded56b260f5f7991638cf5f6be0442abd2ee973eacd",
+  "note": "Owner picked this mark 2026-12-21."
+}
