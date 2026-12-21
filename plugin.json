@@ -1,7 +1,7 @@
 {
   "$schema": "https://raw.githubusercontent.com/daintreehq/daintree/65dbea3a71e9cf6dc4f312cea5387f400000689e/schemas/plugin.schema.json",
   "name": "digitalfrontier.mimo-code",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "displayName": "MiMo Code",
   "description": "Registers the MiMo Code CLI (mimo) as a launchable Daintree agent: interactive TUI via --prompt, headless one-shot via the native run subcommand. PATH-only, declarative only.",
   "authors": [
@@ -47,98 +47,6 @@
         }
       }
     ],
-    "recipes": [
-      {
-        "id": "probe",
-        "name": "Factory [mimo-code]: Probe: brownfield DoD state",
-        "showInEmptyState": true,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory mimo-code probe",
-            "command": "harness2-factory probe --only mimo-code",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "local",
-        "name": "Factory [mimo-code]: Local: pack+icon+install+preset+issue",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory mimo-code local",
-            "command": "harness2-factory local --only mimo-code",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "publish",
-        "name": "Factory [mimo-code]: Publish: commit+public+release+catalog",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory mimo-code publish",
-            "command": "harness2-factory public --only mimo-code --allow-public",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "upstream-sync",
-        "name": "Factory [mimo-code]: Upstream-sync: check latest shipped",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory mimo-code upstream-sync",
-            "command": "harness2-factory upstream-sync --only mimo-code",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "brownfield",
-        "name": "Factory [mimo-code]: Brownfield: doc-vs-code survey + beads grooming",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory mimo-code brownfield",
-            "command": "harness2-factory brownfield run --only mimo-code",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "release-loop",
-        "name": "Factory [mimo-code]: Release loop: groom->work->merge->cut->cleanup",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory mimo-code release-loop",
-            "command": "harness2-factory release all --only mimo-code --allow-public",
-            "exitBehavior": "keep"
-          }
-        ]
-      },
-      {
-        "id": "report",
-        "name": "Factory [mimo-code]: Fleet report",
-        "showInEmptyState": false,
-        "terminals": [
-          {
-            "type": "terminal",
-            "title": "factory mimo-code report",
-            "command": "harness2-factory report",
-            "exitBehavior": "keep"
-          }
-        ]
-      }
-    ]
+    "recipes": []
   }
 }
